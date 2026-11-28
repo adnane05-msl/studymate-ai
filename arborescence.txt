@@ -1,0 +1,83 @@
+Structure du dossier
+Le num‚ro de s‚rie du volume est 000000EF 826C:D8E5
+C:\USERS\USER\DESKTOP\STUDYMATE\SRC
+|   App.jsx
+|   index.css
+|   main.jsx
+|   
++---assets
++---components
+|   +---chat
+|   |       ChatHistory.jsx
+|   |       ChatInput.jsx
+|   |       ChatMessage.jsx
+|   |       DocumentAttachment.jsx
+|   |       
+|   +---common
+|   |       AIBadge.jsx
+|   |       Button.jsx
+|   |       Card.jsx
+|   |       CloudConsentModal.jsx
+|   |       EmptyState.jsx
+|   |       Loader.jsx
+|   |       Logo.jsx
+|   |       MarkdownRenderer.jsx
+|   |       Modal.jsx
+|   |       Toast.jsx
+|   |       
+|   +---documents
+|   |       DocumentCard.jsx
+|   |       DocumentUploader.jsx
+|   |       
+|   +---flashcards
+|   |       Flashcard.jsx
+|   |       
+|   +---layout
+|   |       Header.jsx
+|   |       MainLayout.jsx
+|   |       Sidebar.jsx
+|   |       
+|   \---quizzes
+|           QuizQuestion.jsx
+|           QuizResults.jsx
+|           
++---contexts
+|       AIContext.jsx
+|       AuthContext.jsx
+|       
++---hooks
+|       useDocuments.js
+|       useOnlineStatus.js
+|       
++---pages
+|       Assistant.jsx
+|       Dashboard.jsx
+|       Documents.jsx
+|       ExamSolver.jsx
+|       Landing.jsx
+|       Login.jsx
+|       Register.jsx
+|       Settings.jsx
+|       StudySpace.jsx
+|       
++---services
+|       authService.js
+|       cloudAIService.js
+|       documentService.js
+|       firebase.js
+|       hybridRouter.js
+|       localAIService.js
+|       storageService.js
+|       
++---tests
+|       hybridRouter.test.js
+|       validators.test.js
+|       
+\---utils
+        documentSearch.js
+        pdfExtractor.js
+        promptBuilder.js
+        sampleCourse.js
+        textChunker.js
+        validators.js
+        
